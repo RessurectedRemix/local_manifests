@@ -26,7 +26,7 @@
     <project name="LeDrew2017/android_kernel_samsung_exynos9820_mainline" path="kernel/samsung/exynos9820" remote="rr-ssh" revision="panfrost-mainline" />
 
     <!-- Linaro BSP -->
-    <project name="RessurectedRemix/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="rr-ssh" revision="lineage-24.0" />
+    <project name="RessurectedRemix/android_hardware_samsung_slsi-linaro_camera" path="hardware/samsung_slsi-linaro/camera" remote="rr-ssh" revision="panfrost-mainline" />
     <project name="RessurectedRemix/android_hardware_samsung_slsi-linaro_codec2" path="hardware/samsung_slsi-linaro/codec2" remote="rr-ssh" revision="panfrost-mainline" />
     <project name="RessurectedRemix/android_hardware_samsung_slsi-linaro_config" path="hardware/samsung_slsi-linaro/config" remote="rr-ssh" revision="panfrost-mainline" />
     <project name="RessurectedRemix/android_hardware_samsung_slsi-linaro_exynos" path="hardware/samsung_slsi-linaro/exynos" remote="rr-ssh" revision="panfrost-mainline" />
