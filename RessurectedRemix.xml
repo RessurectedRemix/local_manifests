@@ -16,7 +16,7 @@
     <project name="RessurectedRemix/android_device_samsung_f62" path="device/samsung/f62" remote="rr-ssh" revision="ressurected" />
 
     <!-- Dolby -->
-    <project name="LeDrew2017/hardware_dolby" path="hardware/dolby" remote="github" revision="16" />
+    <project name="RessurectedRemix/android_hardware_dolby" path="hardware/dolby" remote="rr-ssh" revision="17" />
 
     <!-- Hardware OSS parts for Samsung -->
     <project name="RessurectedRemix/android_hardware_samsung" path="hardware/samsung" remote="rr-ssh" revision="panfrost-mainline" />
